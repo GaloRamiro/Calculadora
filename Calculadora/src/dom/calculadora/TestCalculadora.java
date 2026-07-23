@@ -19,6 +19,8 @@ public class TestCalculadora {
 
 		double prom = respuestas.promedio(6, 2, 4);
 		System.out.println("El promedio es: " + prom);
+		
+		respuestas.mostrarResultado();
 
 	}
 

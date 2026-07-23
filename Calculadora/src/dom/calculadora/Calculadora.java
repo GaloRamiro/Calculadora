@@ -13,4 +13,10 @@ public class Calculadora {
 		respuesta = a - b;
 		return respuesta;
 	}
+
+	public double multiplicar(double a, double b) {
+		double respuesta;
+		respuesta = a * b;
+		return respuesta;
+	}
 }

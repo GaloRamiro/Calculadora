@@ -10,6 +10,8 @@ public class TestCalculadora {
 
 		int res = respuestas.restar(6, 2);
 		System.out.println("El resultado de la resta es: " + res);
+		double mul = respuestas.restar(6, 2);
+		System.out.println("El resultado de la multiplicacion es: " + mul);
 
 	}
 
